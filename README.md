@@ -1,2 +1,2 @@
 # sam-dos
-MS-DOES but made by me!
+MS-DOS but made by me!
